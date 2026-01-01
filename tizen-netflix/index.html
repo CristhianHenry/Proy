@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Personal - Tizen</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="logo">
+            <h1>NETFLIX</h1>
+        </div>
+        <nav class="navigation">
+            <a href="#" class="nav-item active" data-category="inicio">Inicio</a>
+            <a href="#" class="nav-item" data-category="peliculas">Películas</a>
+            <a href="#" class="nav-item" data-category="series">Series</a>
+            <a href="#" class="nav-item" data-category="documentales">Documentales</a>
+            <a href="#" class="nav-item" data-category="mi-lista">Mi Lista</a>
+        </nav>
+        <div class="user-menu">
+            <span class="user-name">Usuario</span>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner" id="heroBanner">
+        <div class="hero-content">
+            <h2 class="hero-title">Título Destacado</h2>
+            <p class="hero-description">
+                Descripción del contenido destacado. Una historia emocionante que no te puedes perder.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-play focusable" data-action="play">
+                    <span class="btn-icon">▶</span> Reproducir
+                </button>
+                <button class="btn btn-info focusable" data-action="info">
+                    <span class="btn-icon">ℹ</span> Más información
+                </button>
+            </div>
+        </div>
+        <div class="hero-gradient"></div>
+    </section>
+
+    <!-- Content Rows -->
+    <main class="content" id="contentArea">
+        <div class="content-row" data-category="continuar">
+            <h3 class="row-title">Continuar viendo</h3>
+            <div class="row-items" id="continuar-viendo"></div>
+        </div>
+
+        <div class="content-row" data-category="tendencias">
+            <h3 class="row-title">Tendencias ahora</h3>
+            <div class="row-items" id="tendencias"></div>
+        </div>
+
+        <div class="content-row" data-category="peliculas">
+            <h3 class="row-title">Películas populares</h3>
+            <div class="row-items" id="peliculas-populares"></div>
+        </div>
+
+        <div class="content-row" data-category="series">
+            <h3 class="row-title">Series recomendadas</h3>
+            <div class="row-items" id="series-recomendadas"></div>
+        </div>
+
+        <div class="content-row" data-category="documentales">
+            <h3 class="row-title">Documentales</h3>
+            <div class="row-items" id="documentales"></div>
+        </div>
+    </main>
+
+    <!-- Video Player (Hidden by default) -->
+    <div class="video-player-container" id="videoPlayer" style="display: none;">
+        <video class="video-element" id="videoElement" controls></video>
+        <div class="video-controls" id="videoControls">
+            <div class="video-info">
+                <h2 id="videoTitle">Título del video</h2>
+                <p id="videoDescription">Descripción del contenido</p>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-filled" id="progressFilled"></div>
+            </div>
+            <div class="controls-buttons">
+                <button class="control-btn focusable" id="playPauseBtn">▶</button>
+                <button class="control-btn focusable" id="rewindBtn">⏪ 10s</button>
+                <button class="control-btn focusable" id="forwardBtn">10s ⏩</button>
+                <button class="control-btn focusable" id="backBtn">← Volver</button>
+                <span class="time-display">
+                    <span id="currentTime">00:00</span> / <span id="duration">00:00</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Content Details Modal -->
+    <div class="modal" id="contentModal" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close focusable" id="modalClose">×</button>
+            <div class="modal-body">
+                <h2 id="modalTitle">Título</h2>
+                <div class="modal-meta">
+                    <span class="modal-year" id="modalYear">2024</span>
+                    <span class="modal-duration" id="modalDuration">120 min</span>
+                    <span class="modal-rating" id="modalRating">13+</span>
+                </div>
+                <p id="modalDescription">Descripción del contenido</p>
+                <div class="modal-buttons">
+                    <button class="btn btn-play focusable" id="modalPlayBtn">
+                        <span class="btn-icon">▶</span> Reproducir
+                    </button>
+                    <button class="btn btn-secondary focusable" id="modalAddListBtn">
+                        <span class="btn-icon">+</span> Mi lista
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo -->
+  <rect width="512" height="512" fill="#141414" rx="50"/>
+
+  <!-- Letra N estilo Netflix -->
+  <g transform="translate(100, 80)">
+    <!-- Barra izquierda -->
+    <rect x="0" y="0" width="60" height="352" fill="#E50914"/>
+
+    <!-- Barra diagonal -->
+    <polygon points="60,0 120,0 252,352 192,352" fill="#E50914" opacity="0.8"/>
+
+    <!-- Barra derecha -->
+    <rect x="252" y="0" width="60" height="352" fill="#E50914"/>
+  </g>
+
+  <!-- Texto inferior -->
+  <text x="256" y="470" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    PERSONAL
+  </text>
+</svg>

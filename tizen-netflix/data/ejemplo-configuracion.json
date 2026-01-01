@@ -1,0 +1,72 @@
+{
+  "descripcion": "Ejemplo de configuración para tu catálogo personal",
+  "servidor_local": {
+    "ip": "192.168.1.100",
+    "puerto": 8000,
+    "nota": "Cambia esto por la IP de tu computadora/servidor"
+  },
+  "ejemplo_pelicula": {
+    "id": 1,
+    "title": "Mi Película Favorita",
+    "thumbnail": "http://192.168.1.100:8000/images/pelicula-thumb.jpg",
+    "video": "http://192.168.1.100:8000/videos/mi-pelicula.mp4",
+    "description": "Esta es la descripción de mi película favorita",
+    "year": 2024,
+    "duration": "2h 15m",
+    "rating": "13+",
+    "category": "peliculasPopulares"
+  },
+  "ejemplo_serie": {
+    "id": 2,
+    "title": "Mi Serie - Temporada 1 Episodio 1",
+    "thumbnail": "http://192.168.1.100:8000/images/serie-thumb.jpg",
+    "video": "http://192.168.1.100:8000/videos/serie-s01e01.mp4",
+    "description": "Primer episodio de mi serie favorita",
+    "year": 2024,
+    "duration": "45m",
+    "rating": "16+",
+    "category": "seriesRecomendadas"
+  },
+  "formatos_soportados": [
+    "MP4 (H.264/AVC)",
+    "MP4 (H.265/HEVC)",
+    "WebM",
+    "MKV",
+    "AVI"
+  ],
+  "recomendaciones": {
+    "resolucion_video": "1920x1080 (Full HD) o 3840x2160 (4K)",
+    "resolucion_miniaturas": "300x170 píxeles",
+    "codec_recomendado": "H.264",
+    "bitrate_recomendado": "5-10 Mbps para 1080p",
+    "formato_miniaturas": "JPG o PNG"
+  },
+  "servicios_streaming": {
+    "plex": {
+      "descripcion": "Servidor de medios personal",
+      "ejemplo_url": "http://TU_IP:32400/library/sections/1/all",
+      "nota": "Puedes usar la API de Plex para obtener tu biblioteca"
+    },
+    "jellyfin": {
+      "descripcion": "Alternativa open source a Plex",
+      "ejemplo_url": "http://TU_IP:8096/Items",
+      "nota": "Jellyfin tiene una API REST completa"
+    },
+    "servidor_propio": {
+      "descripcion": "Usa el servidor incluido (server-example.js)",
+      "comando": "node server-example.js",
+      "nota": "La forma más simple para empezar"
+    }
+  },
+  "estructura_carpetas": {
+    "videos": {
+      "peliculas": "videos/peliculas/",
+      "series": "videos/series/",
+      "documentales": "videos/documentales/"
+    },
+    "imagenes": {
+      "thumbnails": "images/thumbnails/",
+      "backgrounds": "images/backgrounds/"
+    }
+  }
+}
